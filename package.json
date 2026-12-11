@@ -1,6 +1,6 @@
 {
   "name": "solid-snap",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "SolidJS library for constrained, grid-based 2D layouts.",
   "type": "module",
   "license": "MIT",
