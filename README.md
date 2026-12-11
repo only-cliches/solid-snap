@@ -10,10 +10,10 @@ Solid Snap gives rectangular items freedom within a logical grid. It handles sna
 ## Installation
 
 ```sh
-npm install solid-snap solid-js
+npm install solid-snap solid-js @solidjs/web
 ```
 
-The package is written in TypeScript and publishes ES modules with generated declaration files. `solid-js` is a peer dependency; `interactjs` supplies pointer and touch interaction mechanics.
+The package targets Solid 2 and publishes ES modules with generated declaration files. `solid-js` and `@solidjs/web` are peer dependencies; `interactjs` supplies pointer and touch interaction mechanics.
 
 ## Controlled usage
 

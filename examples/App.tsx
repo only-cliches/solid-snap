@@ -174,7 +174,7 @@ export function App() {
         <p>Use these focused playgrounds to explore the library before wiring it into an application.</p>
       </header>
       <nav class="examples-tabs" aria-label="Examples">
-        <For each={examples}>{(example) => <button classList={{ active: active() === example.id }} onClick={() => setActive(example.id)}>{example.name}</button>}</For>
+        <For each={examples}>{(example) => <button class={active() === example.id ? "active" : ""} onClick={() => setActive(example.id)}>{example.name}</button>}</For>
       </nav>
       <p class="examples-description">{current().description}</p>
       <Show when={active() === "basic"}><BasicExample /></Show>

@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** migrate the package, demos, tests, and declarations to Solid 2.0.
+- Require Solid 2 and `@solidjs/web` as peer dependencies.
+
 ### Added
 
 - Interactive examples explorer with basic, constraints, and event-lifecycle playgrounds (`npm run dev:examples`).

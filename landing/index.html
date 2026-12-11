@@ -99,7 +99,7 @@
 
     <script type="module">
       import { createComponent, createEffect, createSignal } from "solid-js";
-      import { render } from "solid-js/web";
+      import { render } from "@solidjs/web";
       import { Grid, GridItem, validateLayout } from "../src/index.ts";
       import "../src/styles/solid-snap.css";
 
@@ -127,8 +127,7 @@
       });
       render(Example, document.getElementById("playground-stage"));
 
-      createEffect(() => {
-        const result = validateLayout(layout());
+      createEffect(() => validateLayout(layout()), (result) => {
         document.getElementById("validation").textContent = result.valid ? "✓ valid layout" : JSON.stringify(result.errors, null, 2);
       });
       document.getElementById("show-grid").addEventListener("change", (event) => setShowGrid(event.target.checked));

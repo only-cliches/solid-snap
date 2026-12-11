@@ -1,4 +1,5 @@
-import { createMemo, createSignal, onCleanup, type JSX } from "solid-js";
+import { createMemo, createSignal, onCleanup } from "solid-js";
+import type { JSX } from "@solidjs/web";
 import { GridContext } from "./GridContext";
 import type { GridInteractionEvent, GridProps } from "./types";
 import type { GridRect } from "../core";
@@ -68,7 +69,7 @@ export function Grid(props: GridProps): JSX.Element {
   });
 
   return (
-    <GridContext.Provider value={context}>
+    <GridContext value={context}>
       <div
         ref={surfaceElement}
         class={`solid-snap${props.showGrid ? " solid-snap--show-grid" : ""}${props.class ? ` ${props.class}` : ""}`}
@@ -77,6 +78,6 @@ export function Grid(props: GridProps): JSX.Element {
       >
         {props.children}
       </div>
-    </GridContext.Provider>
+    </GridContext>
   );
 }

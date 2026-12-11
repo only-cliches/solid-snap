@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import solid from "vite-plugin-solid";
+import solid from "@solidjs/vite-plugin";
 import { fileURLToPath } from "node:url";
 
 const base = process.env.PAGES_BASE ?? "/";

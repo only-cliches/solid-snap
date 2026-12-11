@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import solid from "vite-plugin-solid";
+import solid from "@solidjs/vite-plugin";
 
 export default defineConfig({
   plugins: [solid({ solid: { generate: "dom" } })],
@@ -17,7 +17,7 @@ export default defineConfig({
       }
     },
     rollupOptions: {
-      external: ["solid-js", "solid-js/web", "interactjs"]
+      external: ["solid-js", "@solidjs/web", "interactjs"]
     }
   },
   test: {

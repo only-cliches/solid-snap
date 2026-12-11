@@ -4,10 +4,10 @@ import {
   createMemo,
   createSignal,
   onCleanup,
-  onMount,
+  onSettled,
   Show,
-  type JSX
 } from "solid-js";
+import type { JSX } from "@solidjs/web";
 import { pointerDeltaToGrid, rectToPercent, type GridRect } from "../core";
 import {
   calculateDragRect,
@@ -183,7 +183,7 @@ export function GridItem(props: GridItemProps): JSX.Element {
     context.emitEnd(keyboardInteraction);
   };
 
-  onMount(() => {
+  onSettled(() => {
     if (!element) return;
     interactable = interact(element)
       .draggable({
@@ -218,7 +218,7 @@ export function GridItem(props: GridItemProps): JSX.Element {
         style={itemStyle()}
         role="group"
         aria-label={props.ariaLabel}
-        tabIndex={0}
+        tabindex={0}
         data-solid-snap-item={props.id}
         onClick={() => context.select(props.id)}
         onKeyDown={(event) => {
